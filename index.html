@@ -758,6 +758,7 @@ var XL_TEXT = {
     totalRow: 'Total', staffPriceOrders: 'Staff-price orders', staffPriceDiscount: 'Staff-price discount', yes: 'Yes', no: 'No',
     k_refund: 'Refund', k_void: 'Void', pay_in: 'Cash in', pay_out: 'Cash out', phone: 'Phone', laptop: 'Laptop', dine_in: 'Dine-in', takeaway: 'Takeaway', credit: 'On account',
     cls_Star: 'Star', cls_Plowhorse: 'Popular, low profit', cls_Puzzle: 'Profitable, few sold', cls_Dog: 'Low on both', unknown: 'Unknown',
+    giftsCost: 'On the house (cost)', shGifts: 'On the house', customer: 'Customer', givenBy: 'Given by',
     outputVat: 'VAT on sales', inputVat: 'VAT on purchases', netVat: 'VAT to pay', turnoverTax: 'Turnover tax (simplified regime)'
   },
   ar: {
@@ -787,6 +788,7 @@ var XL_TEXT = {
     totalRow: 'الإجمالي', staffPriceOrders: 'طلبات بسعر الموظفين', staffPriceDiscount: 'خصم سعر الموظفين', yes: 'نعم', no: 'لا',
     k_refund: 'مرتجع', k_void: 'إلغاء', pay_in: 'إيداع نقدي', pay_out: 'سحب نقدي', phone: 'الموبايل', laptop: 'اللابتوب', dine_in: 'داخل المحل', takeaway: 'تيك أواي', credit: 'على الحساب',
     cls_Star: 'نجم', cls_Plowhorse: 'مطلوب وربحه قليل', cls_Puzzle: 'مربح وقليل البيع', cls_Dog: 'ضعيف في الاثنين', unknown: 'غير معروف',
+    giftsCost: 'الضيافة (التكلفة)', shGifts: 'الضيافة', customer: 'العميل', givenBy: 'قدّمها',
     outputVat: 'ضريبة المبيعات', inputVat: 'ضريبة المشتريات', netVat: 'الضريبة المستحقة', turnoverTax: 'ضريبة رقم الأعمال (النظام المبسط)'
   }
 };
@@ -888,6 +890,7 @@ function xlSheets(R, P) {
     [], title(x('sOther')),
     kv(x('purchases') + ' (' + pu.invoices + ')', pu.total), pu.spendToSales === null ? null : kv(x('spendToSales'), pu.spendToSales, 'pct'),
     kv(x('staffPrice'), P.discounts.summary.discount), kv(x('allowanceCost'), P.allowance.summary.cost),
+    P.gifts ? kv(x('giftsCost') + ' (' + P.gifts.summary.gifts + ')', P.gifts.summary.cost) : null,
     kv(x('cashShort'), P.cash.summary.short), kv(x('cashOver'), P.cash.summary.over),
     kv(x('stockValue'), R.stock.valuation.total), kv(x('lowItems'), R.stock.low.length, I)
   ].filter(Boolean) });
@@ -937,6 +940,8 @@ function xlSheets(R, P) {
     rows: P.allowance.byPerson.map(function (p) { return [p.name, p.jobTitle || '', p.times, p.quantity, p.cost, p.menuValue]; }) });
   sheets.push({ name: x('shAllowanceItems'), cols: [{ h: x('item'), w: 30 }, { h: x('category'), w: 18 }, { h: x('quantity'), w: 10, f: 'num' }, { h: x('cost'), w: 13, f: M }],
     rows: P.allowance.byProduct.map(function (p) { return [nm(p.name), nm(p.category), p.quantity, p.cost]; }) });
+  if (P.gifts) sheets.push({ name: x('shGifts'), cols: [{ h: x('time'), w: 17 }, { h: x('customer'), w: 18 }, { h: x('reason'), w: 18 }, { h: x('item'), w: 34 }, { h: x('cost'), w: 12, f: M }, { h: x('menuValue'), w: 13, f: M }, { h: x('givenBy'), w: 16 }],
+    rows: P.gifts.list.map(function (g) { return [xTime(g.at), g.customer || '', g.reason, g.items, g.cost, g.menuValue, g.givenBy || '']; }) });
   var tx = P.tax, T = tx.totals;
   if (T.outputVat || T.inputVat || tx.byRate.some(function (b) { return b.rate; })) sheets.push({ name: x('shVat'), cols: [{ h: x('rate'), w: 30 }, { h: x('orders'), w: 10, f: I }, { h: x('salesExVat'), w: 18, f: M }, { h: x('vat'), w: 15, f: M }],
     rows: tx.byRate.map(function (b) { return [b.rate + '%', b.orders, b.salesExVat, b.vat]; }).concat([[], kv(x('outputVat'), T.outputVat), kv(x('inputVat'), T.inputVat), kv(x('netVat'), T.netVat, 'boldMoney')].map(function (r) { return r.length ? [r[0], null, null, r[1]] : r; }),
