@@ -342,7 +342,7 @@ var I18N = {
     noData: 'No data from the main laptop yet. It sends data every 2 minutes while the system is running and online.',
     laptopUpdate: 'Laptop update {ago} · {time} Cairo',
     stale: 'The main laptop has not sent an update since {time}. It may be off, asleep or offline. Figures below are from that time.',
-    justNow: 'just now', minAgo: '{n} min ago', hAgo: '{n} h ago', dAgo: '{n} days ago',
+    justNow: 'just now', minAgo: '{n} min ago', hAgo: '{n} h ago', dAgo: '{n} days ago', dAgo1: '1 day ago', dAgo2: '2 days ago', dAgoFew: '{n} days ago',
     netSales: 'Net sales · business day {day}', orders: 'orders', average: 'average', discounts: 'discounts',
     dayNote: 'A business day runs from your opening hour until the same hour the next morning. Recorded sales only: not profit, and payment labels are not bank settlement.',
     last14: 'Last 14 business days', chartLabel: 'Daily net sales for the last 14 business days', todayAxis: 'Today',
@@ -352,7 +352,7 @@ var I18N = {
     topItems: 'Top items today', noItemsToday: 'No items sold yet today.',
     notifications: 'Notifications', notifyClock: 'Tell me when someone clocks in or out',
     notifyWhat: 'What to tell me about', notifyKindClock: 'Someone clocks in or out',
-    notifyKindDay: 'The day is closed (sales, profit and the cash count)', notifyKindStock: 'Something is out of stock or running low', notifyKindShifts: 'The week’s shifts need setting', notifyKindMaintenance: 'A machine is due for maintenance', maintenanceDue: 'Maintenance due', maintOverdue: 'overdue by {n} days', maintToday: 'due today', maintIn: 'due in {n} days', chooseSupplier: 'Choose a supplier…', newSupplier: '+ New supplier…', newSupplierName: 'New supplier name',
+    notifyKindDay: 'The day is closed (sales, profit and the cash count)', notifyKindStock: 'Something is out of stock or running low', notifyKindShifts: 'The week’s shifts need setting', notifyKindMaintenance: 'A machine is due for maintenance', notifyKindDues: 'Money is due to a supplier', supplierDues: 'Due to suppliers', dueOverdue: 'overdue by {n} days', dueToday: 'due today', dueIn: 'due in {n} days', dueNoDate: 'no date set', dueTotal: 'Owed in total', maintenanceDue: 'Maintenance due', maintOverdue: 'overdue by {n} days', maintToday: 'due today', maintIn: 'due in {n} days', chooseSupplier: 'Choose a supplier…', newSupplier: '+ New supplier…', newSupplierName: 'New supplier name',
     notifyKindNone: 'Choose at least one, or turn notifications off.', notifyKindSaved: 'Saved.',
     notifyOn: 'On for this phone', notifyOff: 'Off for this phone', notifyAsk: 'Turn on',
     notifyStop: 'Turn off', notifyBlocked: 'Notifications are blocked for this app in the phone settings.',
@@ -429,124 +429,124 @@ var I18N = {
     connection: 'Connection problem. Try again.', productCredit: 'Ninja - POS & Restaurant Management System', mode_light: 'Light mode', mode_dark: 'Dark mode', mode_auto: 'Automatic mode', mode_default: 'Business default mode'
   },
   ar: {
-    owners: 'الملّاك', refresh: 'تحديث', switchTo: 'English', sections: 'الأقسام',
+    owners: 'الملاك', refresh: 'تحديث', switchTo: 'English', sections: 'الأقسام',
     Today: 'اليوم', Stock: 'المخزون', Purchases: 'المشتريات', Team: 'الفريق', Profile: 'حسابي',
-    account: 'الحساب', signedInAs: 'مسجّل الدخول باسم {who}', appearance: 'المظهر', colours: 'الألوان', businessColours: 'ألوان النشاط', lightDark: 'فاتح أو داكن',
-    m_business: 'حسب النشاط', m_light: 'فاتح', m_dark: 'داكن', m_auto: 'تلقائي', language: 'اللغة',
+    account: 'الحساب', signedInAs: 'مسجّل الدخول باسم {who}', appearance: 'المظهر', colours: 'الألوان', businessColours: 'ألوان المحل', lightDark: 'فاتح أو داكن',
+    m_business: 'حسب المحل', m_light: 'فاتح', m_dark: 'داكن', m_auto: 'تلقائي', language: 'اللغة',
     changePassword: 'تغيير كلمة المرور', currentPassword: 'كلمة المرور الحالية', newPassword: 'كلمة مرور جديدة (8 أحرف على الأقل)', savePassword: 'حفظ كلمة المرور', passwordChanged: 'تم تغيير كلمة المرور.',
-    signOut: 'تسجيل الخروج', signIn: 'تسجيل الدخول', username: 'اسم المستخدم', password: 'كلمة المرور', signInNote: 'استخدم اسم المستخدم وكلمة المرور اللذين حددهما المالك لك على اللابتوب.',
-    connectTitle: 'اربط نشاطك', connectNote: 'افتح رابط التثبيت من اللابتوب (إعدادات النشاط ← تطبيق الملّاك) أو الصق رابط النشاط هنا.', businessLink: 'رابط النشاط', connect: 'ربط', wrongLink: 'هذا ليس رابط نشاط. انسخه مرة أخرى من اللابتوب.',
-    changeBusiness: 'استخدام نشاط آخر', installApp: 'تثبيت التطبيق', installNote: 'أضفه إلى الشاشة الرئيسية: في كروم اضغط ⋮ ثم تثبيت التطبيق (آيفون: مشاركة ثم إضافة إلى الشاشة الرئيسية).', install: 'تثبيت',
-    noData: 'لا توجد بيانات من اللابتوب الرئيسي بعد. يرسل اللابتوب البيانات كل دقيقتين أثناء تشغيل النظام واتصاله بالإنترنت.',
-    laptopUpdate: 'آخر تحديث من اللابتوب {ago} · {time} بتوقيت القاهرة',
-    stale: 'لم يرسل اللابتوب الرئيسي أي تحديث منذ {time}. قد يكون مغلقًا أو في وضع السكون أو غير متصل. الأرقام أدناه من ذلك الوقت.',
-    justNow: 'الآن', minAgo: 'منذ {n} دقيقة', hAgo: 'منذ {n} ساعة', dAgo: 'منذ {n} يوم',
+    signOut: 'تسجيل الخروج', signIn: 'تسجيل الدخول', username: 'اسم المستخدم', password: 'كلمة المرور', signInNote: 'استخدم اسم المستخدم وكلمة المرور اللذين حددهما المالك لك على الكمبيوتر المحمول.',
+    connectTitle: 'اربط محلك', connectNote: 'افتح رابط التثبيت من الكمبيوتر المحمول (إعدادات المحل ← تطبيق الملاك) أو الصق رابط المحل هنا.', businessLink: 'رابط المحل', connect: 'ربط', wrongLink: 'هذا ليس رابط محل. انسخه مرة أخرى من الكمبيوتر المحمول.',
+    changeBusiness: 'استخدام محل آخر', installApp: 'تثبيت التطبيق', installNote: 'أضفه إلى الشاشة الرئيسية: في كروم اضغط ⋮ ثم تثبيت التطبيق (آيفون: مشاركة ثم إضافة إلى الشاشة الرئيسية).', install: 'تثبيت',
+    noData: 'لا توجد بيانات من الكمبيوتر المحمول الرئيسي بعد. يرسل الكمبيوتر المحمول البيانات كل دقيقتين أثناء تشغيل النظام واتصاله بالإنترنت.',
+    laptopUpdate: 'آخر تحديث من الكمبيوتر المحمول {ago} · {time} بتوقيت القاهرة',
+    stale: 'لم يرسل الكمبيوتر المحمول الرئيسي أي تحديث منذ {time}. قد يكون مغلقًا أو في وضع السكون أو غير متصل. الأرقام أدناه من ذلك الوقت.',
+    justNow: 'الآن', minAgo: 'منذ {n} د', hAgo: 'منذ {n} س', dAgo: 'منذ {n} يومًا', dAgo1: 'منذ يوم', dAgo2: 'منذ يومين', dAgoFew: 'منذ {n} أيام',
     netSales: 'صافي المبيعات · يوم العمل {day}', orders: 'طلبات', average: 'المتوسط', discounts: 'الخصومات',
     dayNote: 'يوم العمل يبدأ من ساعة الفتح حتى نفس الساعة في صباح اليوم التالي. هذه مبيعات مسجلة فقط وليست أرباحًا، وطريقة الدفع المسجلة لا تعني تسوية بنكية.',
     last14: 'آخر 14 يوم عمل', chartLabel: 'صافي المبيعات اليومية لآخر 14 يوم عمل', todayAxis: 'اليوم',
-    mcTitle: 'إقفال الشهر', mcLocked: 'نتيجة الشهر تشمل الرواتب، لذلك تُفتح بكلمة مرور الرواتب.', mcNet: 'صافي المبيعات (بعد المرتجعات)', mcVat: 'القيمة المضافة المحصّلة (مستحقة للضرائب)', mcPurchases: 'المشتريات', mcInvoices: '{n} فواتير', mcSalaries: 'الرواتب', mcPeople: '{n} أشخاص', mcResult: 'نتيجة الشهر', mcLoss: 'خسارة هذا الشهر', mcOpen: 'لم يُقفل بعد. اضغط الزر في آخر يوم، بعد تسجيل آخر فاتورة ودفع الرواتب.', mcClosedOn: 'أُقفل {when} بواسطة {who}', mcChanged: 'تغيّرت الأرقام منذ ذلك: الآن {n}.', mcClose: 'إقفال الشهر', mcAgain: 'إقفال الشهر مرة أخرى', mcConfirm: 'إقفال {m}؟ افعل ذلك بعد تسجيل آخر فاتورة ودفع الرواتب.', mcSent: 'تم الإرسال. يقفل اللابتوب الشهر في المزامنة التالية خلال دقيقتين تقريبًا.', mcNote: 'كل ما تحصّل، ناقص القيمة المضافة فيه، وفواتير الموردين بتاريخ هذا الشهر، ورواتب الشهر. الإيجار والفواتير الأخرى ليست في نينجا.',
-    tapBar: 'اضغط على عمود لترى أرقام ذلك اليوم.', dayOrders: '{n} طلبات', grossProfit: 'مجمل الربح', cogs: 'تكلفة البضاعة', marginOf: 'هامش {p}%', costedShare: 'من {p}% من المبيعات التي لأصنافها تكلفة معروفة. أضف الوصفات والتكاليف على اللابتوب لتغطية أكثر.', noCost: 'لا توجد تكلفة معروفة بعد. أضف الوصفات وتكاليف الأصناف على اللابتوب (المخزون والمنيو) وسيظهر الربح هنا.', noDayProfit: 'لا مبيعات بتكلفة معروفة',
-    paymentsToday: 'مدفوعات اليوم (المسجلة)', nOrders: '{n} طلبات', noSalesToday: 'لا توجد مبيعات اليوم بعد.',
+    mcTitle: 'إغلاق الشهر', mcLocked: 'نتيجة الشهر تشمل الرواتب، لذلك تُفتح بكلمة مرور الرواتب.', mcNet: 'صافي المبيعات (بعد الاسترجاع)', mcVat: 'القيمة المضافة المحصّلة (مستحقة للضرائب)', mcPurchases: 'المشتريات', mcInvoices: 'الفواتير: {n}', mcSalaries: 'الرواتب', mcPeople: 'الأشخاص: {n}', mcResult: 'نتيجة الشهر', mcLoss: 'خسارة هذا الشهر', mcOpen: 'لم يُغلق بعد. اضغط الزر في آخر يوم، بعد تسجيل آخر فاتورة ودفع الرواتب.', mcClosedOn: 'أُغلق {when} بواسطة {who}', mcChanged: 'تغيّرت الأرقام منذ ذلك: الآن {n}.', mcClose: 'إغلاق الشهر', mcAgain: 'إغلاق الشهر مرة أخرى', mcConfirm: 'إغلاق {m}؟ افعل ذلك بعد تسجيل آخر فاتورة ودفع الرواتب.', mcSent: 'تم الإرسال. يغلق الكمبيوتر المحمول الشهر في المزامنة التالية خلال دقيقتين تقريبًا.', mcNote: 'كل ما تحصّل، ناقص القيمة المضافة فيه، وفواتير الموردين بتاريخ هذا الشهر، ورواتب الشهر. الإيجار والفواتير الأخرى ليست في نينجا.',
+    tapBar: 'اضغط على عمود لترى أرقام ذلك اليوم.', dayOrders: 'الطلبات: {n}', grossProfit: 'مجمل الربح', cogs: 'تكلفة البضاعة', marginOf: 'هامش {p}%', costedShare: 'من {p}% من المبيعات التي لأصنافها تكلفة معروفة. أضف الوصفات والتكاليف على الكمبيوتر المحمول لتغطية أكثر.', noCost: 'لا توجد تكلفة معروفة بعد. أضف الوصفات وتكاليف الأصناف على الكمبيوتر المحمول (المخزون وقائمة الطعام) وسيظهر الربح هنا.', noDayProfit: 'لا مبيعات بتكلفة معروفة',
+    paymentsToday: 'مدفوعات اليوم (المسجلة)', nOrders: 'الطلبات: {n}', noSalesToday: 'لا توجد مبيعات اليوم بعد.',
     topItems: 'الأكثر مبيعًا اليوم', noItemsToday: 'لم يُبع أي صنف اليوم بعد.',
     notifications: 'الإشعارات', notifyClock: 'نبّهني عند تسجيل الحضور أو الانصراف',
     notifyWhat: 'أخبرني عن', notifyKindClock: 'تسجيل الحضور أو الانصراف',
-    notifyKindDay: 'إقفال اليوم (المبيعات والأرباح وجرد الكاش)', notifyKindStock: 'صنف خلص أو قارب على الخلاص', notifyKindShifts: 'ورديات الأسبوع محتاجة تتحدد', notifyKindMaintenance: 'ماكينة موعد صيانتها جه', maintenanceDue: 'صيانة مستحقة', maintOverdue: 'متأخرة {n} يوم', maintToday: 'مستحقة اليوم', maintIn: 'بعد {n} يوم', chooseSupplier: 'اختر المورد…', newSupplier: '+ مورد جديد…', newSupplierName: 'اسم المورد الجديد',
+    notifyKindDay: 'إغلاق اليوم (المبيعات والأرباح وجرد النقدية)', notifyKindStock: 'صنف نفد أو أوشك على النفاد', notifyKindShifts: 'ورديات الأسبوع بحاجة إلى تحديد', notifyKindMaintenance: 'ماكينة حان موعد صيانتها', notifyKindDues: 'مبلغ مستحق لمورّد', supplierDues: 'مستحقات الموردين', dueOverdue: 'متأخرة، عدد الأيام: {n}', dueToday: 'مستحقة اليوم', dueIn: 'الأيام المتبقية: {n}', dueNoDate: 'بدون تاريخ', dueTotal: 'إجمالي المستحق', maintenanceDue: 'صيانة مستحقة', maintOverdue: 'متأخرة، عدد الأيام: {n}', maintToday: 'مستحقة اليوم', maintIn: 'الأيام المتبقية: {n}', chooseSupplier: 'اختر المورد…', newSupplier: '+ مورد جديد…', newSupplierName: 'اسم المورد الجديد',
     notifyKindNone: 'اختر نوعًا واحدًا على الأقل، أو أوقف الإشعارات.', notifyKindSaved: 'تم الحفظ.',
     notifyOn: 'مفعّلة على هذا الهاتف', notifyOff: 'غير مفعّلة على هذا الهاتف', notifyAsk: 'تفعيل',
     notifyStop: 'إيقاف', notifyBlocked: 'الإشعارات محظورة لهذا التطبيق من إعدادات الهاتف.',
     notifyUnsupported: 'هذا الهاتف لا يدعم الإشعارات. على الآيفون أضف التطبيق إلى الشاشة الرئيسية أولًا.',
-    notifyNotSetUp: 'لم تُفعَّل للمحل بعد. يفعّلها أحد الملاك من نينجا على اللابتوب.',
-    notifyLate: 'تصل خلال دقيقتين تقريبًا، وفقط عندما يكون اللابتوب يعمل ومتصلًا بالإنترنت.',
+    notifyNotSetUp: 'لم تُفعَّل للمحل بعد. يفعّلها أحد الملاك من نينجا على الكمبيوتر المحمول.',
+    notifyLate: 'تصل خلال دقيقتين تقريبًا، وفقط عندما يكون الكمبيوتر المحمول يعمل ومتصلًا بالإنترنت.',
     drawer: 'درج النقدية', drawerOpen: 'مفتوح منذ {when}', drawerFloat: 'بدأ بـ {n}',
-    drawerExpected: 'المفروض به', drawerCounted: 'الفعلي', drawerShort: 'عجز {n}', drawerOver: 'زيادة {n}',
+    drawerExpected: 'المتوقع', drawerCounted: 'الفعلي', drawerShort: 'عجز {n}', drawerOver: 'زيادة {n}',
     drawerExact: 'مطابق تمامًا', drawerNone: 'لا يوجد جرد للدرج بعد.', drawerClosedBy: 'أغلقه {who}',
-    recentOrders: 'أحدث الطلبات', noOrders: 'لا توجد طلبات مسجلة بعد.', dineIn: 'داخل المحل', takeaway: 'تيك أواي',
-    cash: 'نقدًا', instapay: 'إنستاباي', opay_visa: 'كارت بنك', credit: 'على الحساب',
-    lowItems: '{n} صنف عند الحد الأدنى أو أقل.', noLow: 'لا توجد أصناف منخفضة.',
-    stockHelp: 'اضغط على أي صنف لجرده أو إضافة توريد أو تسجيل استهلاك أو هالك أو تغيير الحد الأدنى. تُطبق التغييرات على اللابتوب الرئيسي عند المزامنة التالية (حوالي دقيقتين).',
+    recentOrders: 'أحدث الطلبات', noOrders: 'لا توجد طلبات مسجلة بعد.', dineIn: 'داخل المحل', takeaway: 'خارجي',
+    cash: 'نقدي', instapay: 'إنستاباي', opay_visa: 'بطاقة بنكية', credit: 'على الحساب',
+    lowItems: 'أصناف عند الحد الأدنى أو أقل: {n}.', noLow: 'لا توجد أصناف منخفضة.',
+    stockHelp: 'اضغط على أي صنف لجرده أو إضافة توريد أو تسجيل استهلاك أو هالك أو تغيير الحد الأدنى. تُطبق التغييرات على الكمبيوتر المحمول الرئيسي عند المزامنة التالية (حوالي دقيقتين).',
     addItem: '+ إضافة صنف جديد', searchStock: 'ابحث في المخزون', noMatch: 'لا توجد أصناف مطابقة.',
-    minimumOf: 'الحد الأدنى {n} {unit}', update: 'تحديث {name}', changesFromPhones: 'تغييرات المخزون من الموبايل', item: 'صنف',
+    minimumOf: 'الحد الأدنى {n} {unit}', update: 'تحديث {name}', changesFromPhones: 'تغييرات المخزون من الهاتف', item: 'صنف',
     k_count: 'جرد', k_receive: 'توريد', k_waste: 'استهلاك / هالك', k_minimum: 'حد أدنى جديد', k_newItem: 'صنف جديد', k_price: 'تكلفة جديدة', k_sellPrice: 'سعر البيع',
-    s_pending: 'في انتظار اللابتوب', s_applied: 'تم التطبيق', s_rejected: 'مرفوض', s_imported: 'على اللابتوب',
-    close: 'إغلاق', newStockItem: 'صنف مخزون جديد', laptopRecord: 'المسجل على اللابتوب: {q} {unit} · الحد الأدنى {p} {unit}',
+    s_pending: 'في انتظار الكمبيوتر المحمول', s_applied: 'تم التطبيق', s_rejected: 'مرفوض', s_imported: 'على الكمبيوتر المحمول',
+    close: 'إغلاق', newStockItem: 'صنف مخزون جديد', laptopRecord: 'المسجل على الكمبيوتر المحمول: {q} {unit} · الحد الأدنى {p} {unit}',
     t_count: 'جرد', t_receive: 'توريد', t_waste: 'استهلاك / هالك', t_minimum: 'الحد الأدنى', t_price: 'التكلفة', t_sellPrice: 'سعر البيع',
-    sellNow: 'على الكاشير باسم {name}، بيتباع بـ {price}.', sellNotYet: 'مش على الكاشير لسه. حط له سعر بيع وهيتضاف للمنيو ويتباع زي ما هو: كل بيع يخصم 1 من المخزون.',
-    sellIngredient: 'ده مكوّن في أصناف المنيو، فمالوش سعر بيع لوحده. غيّر أسعار الأصناف دي من المنيو على اللابتوب.', sellsFor: 'بيتباع بـ {price}',
+    sellNow: 'في نقطة البيع باسم {name}، يُباع بـ {price}.', sellNotYet: 'ليس في نقطة البيع بعد. حدّد له سعر بيع وسيُضاف إلى قائمة الطعام ويُباع كما هو: كل بيع يخصم 1 من المخزون.',
+    sellIngredient: 'هذا مكوّن في أصناف قائمة الطعام، فليس له سعر بيع مستقل. غيّر أسعار هذه الأصناف من قائمة الطعام على الكمبيوتر المحمول.', sellsFor: 'يُباع بـ {price}',
     h_price: 'كم دفعت في العبوة، وكم كان بداخلها. نينجا يحسب تكلفة كل {unit}.',
     packPaid: 'سعر العبوة (جنيه)', packHeld: 'الكمية داخلها ({unit})', costPer: '{price} جنيه لكل {size} {unit}', noPrice: 'لا يوجد سعر بعد',
-    h_count: 'كم {unit} موجود فعليًا الآن؟ سيحل هذا الرقم محل رقم اللابتوب.',
+    h_count: 'كم {unit} موجود فعليًا الآن؟ سيحل هذا الرقم محل رقم الكمبيوتر المحمول.',
     h_receive: 'كم {unit} وصل؟ ستتم إضافته.',
     h_waste: 'كم {unit} استُهلك خارج المبيعات أو انسكب أو تم التخلص منه؟ سيتم خصمه.',
     h_minimum: 'نبّهني عندما يصل المخزون إلى هذا العدد من {unit} أو أقل.',
     quantityUnit: 'الكمية ({unit})', reason: 'السبب', reasonHint: 'مثال: لبن منتهي الصلاحية، انسكب', noteOptional: 'ملاحظة (اختياري)',
     itemName: 'اسم الصنف', unitLabel: 'الوحدة', categoryLabel: 'الفئة', chooseOne: 'اختر…', menuCategoryNone: 'نفس الفئة', categoryOptional: 'الفئة (اختياري)', categoryHint: 'مثال: ألبان، تغليف',
-    quantityNow: 'الكمية الحالية', minimumBefore: 'الحد الأدنى قبل التنبيه', sendToLaptop: 'إرسال إلى اللابتوب', sending: 'جارٍ الإرسال…',
-    costTitle: 'التكلفة', costHint: 'من الفاتورة: سعر العبوة الواحدة وكان فيها كام. نينجا يحسب تكلفة كل وحدة. ممكن تسيبهم فاضيين وتضيفهم بعدين.',
-    packHeldNew: 'الكمية اللي كانت في العبوة (بالوحدة اللي فوق)',
-    sellTitle: 'سعر البيع', sellHint: 'للحاجات اللي بتتباع زي ما هي بس، زي كانز أو زجاجة أو سناك. هتتضاف للمنيو، وكل بيع يخصم 1 من المخزون. سيبه فاضي للمكونات.',
-    sellPrice: 'سعر البيع (جنيه)', menuCategory: 'قسم المنيو', menuCategoryHint: 'مثال: مشروبات غازية، سناكس',
-    bothPack: 'اكتب سعر العبوة والكمية اللي فيها مع بعض، أو سيبهم فاضيين.',
-    stockSent: 'تم إرسال {what}. سيُطبق على اللابتوب عند المزامنة التالية.', stockWhat: '{kind} {q} {unit} لصنف {name}', newItemWhat: 'الصنف الجديد {name}',
+    quantityNow: 'الكمية الحالية', minimumBefore: 'الحد الأدنى قبل التنبيه', sendToLaptop: 'إرسال إلى الكمبيوتر المحمول', sending: 'جارٍ الإرسال…',
+    costTitle: 'التكلفة', costHint: 'من الفاتورة: سعر العبوة الواحدة والكمية التي كانت فيها. يحسب نينجا تكلفة كل وحدة. يمكنك تركهما فارغين وإضافتهما لاحقًا.',
+    packHeldNew: 'الكمية التي كانت في العبوة (بالوحدة المذكورة أعلاه)',
+    sellTitle: 'سعر البيع', sellHint: 'للأصناف التي تُباع كما هي فقط، مثل علبة أو زجاجة أو وجبة خفيفة. ستُضاف إلى قائمة الطعام، وكل بيع يخصم 1 من المخزون. اتركه فارغًا للمكونات.',
+    sellPrice: 'سعر البيع (جنيه)', menuCategory: 'قسم قائمة الطعام', menuCategoryHint: 'مثال: مشروبات غازية، وجبات خفيفة',
+    bothPack: 'اكتب سعر العبوة والكمية التي فيها معًا، أو اتركهما فارغين.',
+    stockSent: 'تم إرسال {what}. سيُطبق على الكمبيوتر المحمول عند المزامنة التالية.', stockWhat: '{kind} {q} {unit} لصنف {name}', newItemWhat: 'الصنف الجديد {name}',
     retryStock: 'اضغط إرسال مرة أخرى لإعادة المحاولة بأمان.',
     newPurchase: 'مشتريات جديدة', supplier: 'المورد', invoiceDate: 'تاريخ الفاتورة', totalEgp: 'الإجمالي (جنيه)', whatBought: 'ماذا اشتريت؟',
-    receiptFile: 'صورة الإيصال أو ملف PDF', purchaseNote: 'تُحفظ في Google Drive الخاص بالنشاط، ثم تُضاف إلى اللابتوب عند المزامنة التالية. يتم تصغير الصور قبل الرفع.',
-    savePurchase: 'حفظ المشتريات', saving: 'جارٍ الحفظ…', sentFromPhones: 'مرسلة من الموبايل', laptopPurchases: 'المشتريات على اللابتوب',
-    enteredOn: 'أُدخلت من {src}', src_laptop: 'اللابتوب', src_phone: 'الموبايل', viewReceipt: 'عرض الإيصال', receiptUploading: 'جارٍ رفع الإيصال من اللابتوب…',
+    receiptFile: 'صورة الإيصال أو ملف PDF', purchaseNote: 'تُحفظ في Google Drive الخاص بالمحل، ثم تُضاف إلى الكمبيوتر المحمول عند المزامنة التالية. يتم تصغير الصور قبل الرفع.',
+    savePurchase: 'حفظ المشتريات', saving: 'جارٍ الحفظ…', sentFromPhones: 'مرسلة من الهاتف', laptopPurchases: 'المشتريات على الكمبيوتر المحمول',
+    enteredOn: 'أُدخلت من {src}', src_laptop: 'الكمبيوتر المحمول', src_phone: 'الهاتف', viewReceipt: 'عرض الإيصال', receiptUploading: 'جارٍ رفع الإيصال من الكمبيوتر المحمول…',
     noPurchases: 'لا توجد مشتريات مسجلة بعد.',
-    purchaseSaved: 'تم حفظ المشتريات في Drive. ستُضاف إلى اللابتوب عند المزامنة التالية. لا يتم تعديل المخزون.',
+    purchaseSaved: 'تم حفظ المشتريات في Drive. ستُضاف إلى الكمبيوتر المحمول عند المزامنة التالية. لا يتم تعديل المخزون.',
     retryPurchase: 'بياناتك محفوظة؛ اضغط حفظ مرة أخرى لإعادة المحاولة بأمان.',
     pdfTooBig: 'يجب أن يكون ملف PDF أقل من 10 ميجابايت', cannotRead: 'تعذرت قراءة الملف', badImage: 'صيغة الصورة غير مدعومة. استخدم صورة أو PNG أو PDF.',
     receipt: 'الإيصال', loadingReceipt: 'جارٍ تحميل الإيصال…', downloadPdf: 'تنزيل إيصال PDF',
-    back: 'رجوع', cancel: 'إلغاء', security: 'الخصوصية والأمان', lockOnShort: 'مقفول برقم سري', lockOffShort: 'بدون قفل',
-    notifyThisPhone: 'الإشعارات على الهاتف ده', notifyHistory: 'آخر 7 أيام', notifyHistoryEmpty: 'مفيش إشعارات في آخر 7 أيام.', notifyHistoryNote: 'بتتحفظ على الهاتف ده لمدة أسبوع وبعدين بتتمسح لوحدها.',
-    lockPin: 'قفل التطبيق برقم سري', lockPinNote: 'بيتطلب لما تفتح التطبيق، وبعد دقيقة من الخروج منه.', lockChange: 'تغيير الرقم السري',
-    lockBio: 'الفتح بالبصمة أو الوجه', lockBioNote: 'بيستخدم بصمة أو وجه الهاتف نفسه. الرقم السري شغال دايمًا برضه.', lockBioNeedPin: 'فعّل الرقم السري الأول.',
-    lockBioUnsupported: 'الهاتف أو المتصفح ده ما يقدرش يعمل كده.', lockBioFailed: 'التحقق بالبصمة أو الوجه ما كملش. حاول تاني.',
-    lockWelcome: 'أهلًا بيك', lockEnter: 'اكتب الرقم السري لفتح التطبيق', lockCurrent: 'الرقم السري الحالي', lockEnterCurrent: 'اكتب رقمك السري الحالي',
-    lockChoose: 'اختر رقم سري', lockAgain: 'اكتبه تاني', lockChooseNote: 'أربع أرقام، بيتطلبوا كل مرة تفتح التطبيق.',
-    lockMismatch: 'الرقمين مش زي بعض. ابدأ من الأول.', lockWrong: 'الرقم السري غلط. فاضل {n} محاولات.', lockWrongPlain: 'الرقم السري غلط.',
-    lockForgot: 'نسيت؟', lockForgotConfirm: 'نسيت الرقم السري؟ هيتسجل خروجك، وتقدر تدخل تاني باسم المستخدم وكلمة المرور.',
+    back: 'رجوع', cancel: 'إلغاء', security: 'الخصوصية والأمان', lockOnShort: 'مقفل برقم سري', lockOffShort: 'بدون قفل',
+    notifyThisPhone: 'الإشعارات على هذا الهاتف', notifyHistory: 'آخر 7 أيام', notifyHistoryEmpty: 'لا توجد إشعارات في آخر 7 أيام.', notifyHistoryNote: 'تُحفظ على هذا الهاتف لمدة أسبوع ثم تُحذف تلقائيًا.',
+    lockPin: 'قفل التطبيق برقم سري', lockPinNote: 'يُطلب عند فتح التطبيق، وبعد دقيقة من الخروج منه.', lockChange: 'تغيير الرقم السري',
+    lockBio: 'الفتح بالبصمة أو الوجه', lockBioNote: 'يستخدم بصمة أو وجه الهاتف نفسه. يعمل الرقم السري دائمًا أيضًا.', lockBioNeedPin: 'فعّل الرقم السري أولًا.',
+    lockBioUnsupported: 'هذا الهاتف أو المتصفح لا يدعم ذلك.', lockBioFailed: 'لم يكتمل التحقق بالبصمة أو الوجه. حاول مرة أخرى.',
+    lockWelcome: 'أهلًا بك', lockEnter: 'اكتب الرقم السري لفتح التطبيق', lockCurrent: 'الرقم السري الحالي', lockEnterCurrent: 'اكتب رقمك السري الحالي',
+    lockChoose: 'اختر رقمًا سريًا', lockAgain: 'اكتبه مرة أخرى', lockChooseNote: 'أربعة أرقام، تُطلب في كل مرة تفتح فيها التطبيق.',
+    lockMismatch: 'الرقمان غير متطابقين. ابدأ من جديد.', lockWrong: 'الرقم السري غير صحيح. المحاولات المتبقية: {n}.', lockWrongPlain: 'الرقم السري غير صحيح.',
+    lockForgot: 'نسيت؟', lockForgotConfirm: 'نسيت الرقم السري؟ سيتم تسجيل خروجك، ويمكنك تسجيل الدخول مرة أخرى باسم المستخدم وكلمة المرور.',
     lockUseBio: 'استخدم البصمة أو الوجه', lockDelete: 'مسح',
-    lockNote: 'القفل بيحمي التطبيق على الهاتف ده. بعد خمس محاولات غلط، أو لو نسيت الرقم السري، بتدخل تاني باسم المستخدم وكلمة المرور وتختار رقم جديد.',
-    lockSaved: 'تم حفظ الرقم السري. التطبيق هيطلبه من دلوقتي.', lockRemoved: 'قفل الرقم السري اتلغى.', lockBioOn: 'الفتح بالبصمة أو الوجه اتفعّل.', lockBioOff: 'الفتح بالبصمة أو الوجه اتلغى.',
-    weeklyShifts: 'الورديات', attendanceTab: 'الحضور', thisWeek: 'الأسبوع ده', nextWeek: 'الأسبوع الجاي', weekAfter: 'اللي بعده',
+    lockNote: 'يحمي القفل التطبيق على هذا الهاتف. بعد خمس محاولات خاطئة، أو إذا نسيت الرقم السري، تسجّل الدخول مرة أخرى باسم المستخدم وكلمة المرور وتختار رقمًا جديدًا.',
+    lockSaved: 'تم حفظ الرقم السري. سيطلبه التطبيق من الآن.', lockRemoved: 'تم إلغاء قفل الرقم السري.', lockBioOn: 'تم تفعيل الفتح بالبصمة أو الوجه.', lockBioOff: 'تم إلغاء الفتح بالبصمة أو الوجه.',
+    weeklyShifts: 'الورديات', attendanceTab: 'الحضور', thisWeek: 'هذا الأسبوع', nextWeek: 'الأسبوع القادم', weekAfter: 'الذي يليه',
     shiftsHint: 'اضغط على اليوم لتغييره: صباحي، ثم مسائي، ثم إجازة.', sh_Morning: 'صباحي', sh_Night: 'مسائي', sh_Off: 'إجازة', shM: 'ص', shN: 'م', shOff: 'راحة',
-    copyLastWeek: 'انسخ الأسبوع اللي قبله', allMorning: 'الكل صباحي', allNight: 'الكل مسائي',
-    shiftsNoDayOff: 'بدون يوم إجازة', shiftsDaysOff: '{n} أيام إجازة',
-    shiftsSent: 'تم الإرسال. اللابتوب هيطبّقها في المزامنة الجاية، خلال دقيقتين تقريبًا.', shiftsWaiting: 'في انتظار اللابتوب…', shiftsApplied: 'الورديات الجديدة وصلت اللابتوب.',
-    shiftsRefused: 'اللابتوب ما قبلش الورديات دي.', shiftsLeave: 'تخرج من غير ما تبعت التعديلات؟',
-    shiftsNote: 'لو الأسبوع ما اتحددش في وقته، محدش بيتعطل: اللي يسجل حضور بيتحسب على الوردية اللي جه فيها فعلًا.',
-    shiftsNobody: 'لا يوجد موظفين على المرتبات بعد. أضفهم من اللابتوب في الحضور.', shiftsNeedUpdate: 'حدّث نينجا على اللابتوب علشان تحدد الورديات من الموبايل.',
-    recentShifts: 'أحدث الورديات', shiftIn: 'دخول {t}', shiftOut: 'خروج {t}', closed: 'مغلقة', onShift: 'في الوردية', clockOutBtn: 'تسجيل انصراف', clockOutConfirm: 'تسجيل انصراف {name} الآن؟ ينهي اللابتوب الوردية في تحديثه التالي ويُكتب الانصراف في سجل اليوم.', clockOutSent: 'تم الإرسال. يسجّل اللابتوب الانصراف في تحديثه التالي خلال دقيقتين تقريبًا.',
+    copyLastWeek: 'انسخ الأسبوع السابق', allMorning: 'الكل صباحي', allNight: 'الكل مسائي',
+    shiftsNoDayOff: 'بدون يوم إجازة', shiftsDaysOff: 'أيام الإجازة: {n}',
+    shiftsSent: 'تم الإرسال. سيطبّقها الكمبيوتر المحمول في المزامنة التالية، خلال دقيقتين تقريبًا.', shiftsWaiting: 'في انتظار الكمبيوتر المحمول…', shiftsApplied: 'وصلت الورديات الجديدة إلى الكمبيوتر المحمول.',
+    shiftsRefused: 'لم يقبل الكمبيوتر المحمول هذه الورديات.', shiftsLeave: 'هل تريد الخروج دون إرسال التعديلات؟',
+    shiftsNote: 'إذا لم يُحدَّد الأسبوع في وقته، فلن يتعطل أحد: من يسجّل حضوره يُحتسب على الوردية التي حضر فيها فعلًا.',
+    shiftsNobody: 'لا يوجد موظفون على كشف الرواتب بعد. أضفهم من الكمبيوتر المحمول في الحضور.', shiftsNeedUpdate: 'حدّث نينجا على الكمبيوتر المحمول لتحديد الورديات من الهاتف.',
+    recentShifts: 'أحدث الورديات', shiftIn: 'دخول {t}', shiftOut: 'خروج {t}', closed: 'مغلقة', onShift: 'في الوردية', clockOutBtn: 'تسجيل انصراف', clockOutConfirm: 'تسجيل انصراف {name} الآن؟ ينهي الكمبيوتر المحمول الوردية في تحديثه التالي ويُكتب الانصراف في سجل اليوم.', clockOutSent: 'تم الإرسال. يسجّل الكمبيوتر المحمول الانصراف في تحديثه التالي خلال دقيقتين تقريبًا.',
     Payroll: 'الرواتب', Reports: 'التقارير',
     stockItems: 'الأصناف', invoices: 'الفواتير',
     p_today: 'اليوم', p_month: 'هذا الشهر', p_last: 'الشهر الماضي',
-    monthSales: 'صافي المبيعات - {m}', refundsGiven: 'المرتجعات', monthOrders: 'الطلبات', noMonthData: 'لا توجد مبيعات مسجلة في هذا الشهر.',
+    monthSales: 'صافي المبيعات - {m}', refundsGiven: 'عمليات الاسترجاع', monthOrders: 'الطلبات', noMonthData: 'لا توجد مبيعات مسجلة في هذا الشهر.',
     sixMonths: 'آخر 6 أشهر', paymentsPeriod: 'طرق الدفع', topPeriod: 'الأكثر مبيعًا',
-    payrollOff: 'الرواتب غير مفعّلة بعد. من اللابتوب، افتح تطبيق الهاتف للملاك واضبط عبارة مرور الرواتب.',
-    payrollNobody: 'لا يوجد موظفون في الحضور والرواتب بعد. من اللابتوب، افتح "الأشخاص والصلاحيات" وأضف كل موظف براتب شهري.',
+    payrollOff: 'الرواتب غير مفعّلة بعد. من الكمبيوتر المحمول، افتح تطبيق الملاك واضبط عبارة مرور الرواتب.',
+    payrollNobody: 'لا يوجد موظفون في الحضور والرواتب بعد. من الكمبيوتر المحمول، افتح "الموظفون والصلاحيات" وأضف كل موظف براتب شهري.',
     payrollLocked: 'الرواتب مقفلة على هذا الهاتف.', payrollPass: 'عبارة مرور الرواتب', unlock: 'فتح', unlocking: 'جارٍ الفتح…',
-    payrollWrong: 'عبارة المرور لا تطابق المضبوطة على اللابتوب.',
-    payrollNote: 'الرواتب مشفّرة على اللابتوب. تحتفظ Google ببيانات لا تستطيع قراءتها، ولا يفتحها على هاتفك سوى عبارة المرور هذه.',
+    payrollWrong: 'عبارة المرور لا تطابق المضبوطة على الكمبيوتر المحمول.',
+    payrollNote: 'الرواتب مشفّرة على الكمبيوتر المحمول. تحتفظ Google ببيانات لا تستطيع قراءتها، ولا يفتحها على هاتفك سوى عبارة المرور هذه.',
     rememberPhone: 'إبقاء الفتح على هذا الهاتف', lockPayroll: 'قفل الرواتب على هذا الهاتف',
     lateOnly: 'منها تأخير الحضور', earlyOnly: 'منها الانصراف المبكر',
-    month: 'الشهر', netPay: 'صافي الراتب', baseSalary: 'الراتب الأساسي', deductions: 'الخصومات', bonuses: 'المكافآت', overtimePay: 'الوقت الإضافي',
+    month: 'الشهر', netPay: 'صافي الراتب', baseSalary: 'الراتب الأساسي', deductions: 'الخصومات', bonuses: 'المكافآت', overtimePay: 'العمل الإضافي',
     otHours: '{n} س', otMins: '{h}س {m}د', insuranceShare: 'التأمين الاجتماعي (حصة العامل)', insuranceEmployer: 'حصة صاحب العمل في التأمين: {n}', kpiBonusLabel: 'مكافأة الأداء', excellence: 'مكافأة التميز', daysWorked: 'أيام العمل', daysOffLabel: 'أيام الراحة',
     noShowsLabel: 'أيام الغياب', lateDays: 'أيام التأخير', warningsLabel: 'الإنذارات', kpiScores: 'درجات الأداء', kpiSave: 'حفظ درجات الأداء',
-    kpiSaved: 'تم إرسال الدرجات. ستظهر هنا بعد مزامنة اللابتوب.', kpiWaiting: 'في انتظار اللابتوب', noPayrollMonth: 'لا يوجد تسجيل لهذا الشهر بعد.',
+    kpiSaved: 'تم إرسال الدرجات. ستظهر هنا بعد مزامنة الكمبيوتر المحمول.', kpiWaiting: 'في انتظار الكمبيوتر المحمول', noPayrollMonth: 'لا يوجد تسجيل لهذا الشهر بعد.',
     monthByMonth: 'شهرًا بشهر', payDays: 'الحضور', backToTeam: 'كل الموظفين', kpiOutOf: 'من 5',
-    noShifts: 'لم تُسجل أي ورديات على نظام الكاشير الجديد بعد.',
-    attNobody: 'لا يوجد موظفون على كشف الرواتب بعد. أضفهم من اللابتوب، تحت الحضور.', attNeedUpdate: 'حدّث نينجا على اللابتوب لترى الحضور اليومي هنا.', attEmployee: 'الموظف', attHint: 'اضغط على يوم لتصحيحه. اللابتوب يطبّق التغيير في المزامنة التالية ويسجّل الوقت كمُدخل يدويًا.',
-    attLate: 'تأخير {n} دقيقة', attEarly: 'انصرف مبكرًا {n} دقيقة', attPinFlag: 'PIN بعد {n} محاولات Face ID فاشلة', attNoId: 'PIN · لا يوجد Face ID', onTime: 'في الموعد', attEmpty: 'لا شيء مسجّل هذا الشهر بعد.',
-    attEdit: 'تصحيح يوم', attEditNote: 'اترك الوقت فارغًا إن لم يسجّل الشخص. الوقت المُدخل يُعلَّم على اللابتوب كمُدخل يدويًا.', attIn: 'الحضور', attOut: 'الانصراف', attShift: 'الوردية', attSpecial: 'يوم خاص', attNormal: 'يوم عادي', attNotes: 'ملاحظة',
-    attSent: 'تم الإرسال. يطبّقه اللابتوب في المزامنة التالية خلال دقيقتين تقريبًا.', attWaiting: 'أُرسل، في انتظار اللابتوب', attRefused: 'لم يقبله اللابتوب', sh_NoShow: 'غياب',
-    privacyNote: 'لا تُرسل كلمات المرور إلى Google أبدًا، والرواتب تُرسل مشفّرة: تحتفظ Google ببيانات لا تستطيع قراءتها. إدارة الموظفين وقواعد الحضور تتم على اللابتوب الرئيسي.',
-    connection: 'مشكلة في الاتصال. حاول مرة أخرى.', productCredit: 'نينجا - نظام نقاط البيع وإدارة المطاعم', mode_light: 'الوضع الفاتح', mode_dark: 'الوضع الداكن', mode_auto: 'وضع تلقائي', mode_default: 'الوضع الافتراضي للنشاط'
+    noShifts: 'لم تُسجل أي ورديات على نظام نقطة البيع الجديد بعد.',
+    attNobody: 'لا يوجد موظفون على كشف الرواتب بعد. أضفهم من الكمبيوتر المحمول، تحت الحضور.', attNeedUpdate: 'حدّث نينجا على الكمبيوتر المحمول لترى الحضور اليومي هنا.', attEmployee: 'الموظف', attHint: 'اضغط على يوم لتصحيحه. يطبّق الكمبيوتر المحمول التغيير في المزامنة التالية ويسجّل الوقت كمُدخل يدويًا.',
+    attLate: 'تأخير {n} د', attEarly: 'انصراف مبكر {n} د', attPinFlag: 'الرقم السري بعد فشل Face ID (المحاولات: {n})', attNoId: 'الرقم السري · لا يوجد Face ID', onTime: 'في الموعد', attEmpty: 'لا شيء مسجّل هذا الشهر بعد.',
+    attEdit: 'تصحيح يوم', attEditNote: 'اترك الوقت فارغًا إن لم يسجّل الشخص. الوقت المُدخل يُعلَّم على الكمبيوتر المحمول كمُدخل يدويًا.', attIn: 'الحضور', attOut: 'الانصراف', attShift: 'الوردية', attSpecial: 'يوم خاص', attNormal: 'يوم عادي', attNotes: 'ملاحظة',
+    attSent: 'تم الإرسال. يطبّقه الكمبيوتر المحمول في المزامنة التالية خلال دقيقتين تقريبًا.', attWaiting: 'أُرسل، في انتظار الكمبيوتر المحمول', attRefused: 'لم يقبله الكمبيوتر المحمول', sh_NoShow: 'غياب',
+    privacyNote: 'لا تُرسل كلمات المرور إلى Google أبدًا، والرواتب تُرسل مشفّرة: تحتفظ Google ببيانات لا تستطيع قراءتها. إدارة الموظفين وقواعد الحضور تتم على الكمبيوتر المحمول الرئيسي.',
+    connection: 'مشكلة في الاتصال. حاول مرة أخرى.', productCredit: 'نينجا - نظام نقاط البيع وإدارة المطاعم', mode_light: 'الوضع الفاتح', mode_dark: 'الوضع الداكن', mode_auto: 'وضع تلقائي', mode_default: 'الوضع الافتراضي للمحل'
   }
 };
 // Messages that come back from the Ninja backend or laptop (English) and their Arabic versions.
 var SERVER_AR = [
-  [/^This Google account is not an owner of this business\.?$/, 'حساب Google هذا ليس من حسابات ملّاك هذا النشاط.'],
+  [/^This Google account is not an owner of this business\.?$/, 'حساب Google هذا ليس من حسابات ملّاك هذا المحل.'],
   [/^Owners app not linked yet.*$/, 'التطبيق غير مربوط بعد. يجب أن يفتحه المالك المسؤول أولًا.'],
   [/^Sign-in expired.*$/, 'انتهت صلاحية تسجيل الدخول. أعد تحميل التطبيق.'],
   [/^Sign-in (not valid|required)$/, 'تسجيل الدخول غير صالح. أعد تحميل التطبيق.'],
@@ -561,9 +561,9 @@ var SERVER_AR = [
   [/^Enter a starting quantity and minimum of 0 or more$/, 'أدخل كمية بداية وحدًا أدنى صفرًا أو أكثر'],
   [/^Choose a stock item$/, 'اختر صنفًا من المخزون'],
   [/^Reason is too long$/, 'السبب طويل جدًا'],
-  [/^Owner email not linked to an active owner on the laptop$/, 'البريد غير مربوط بمالك نشط على اللابتوب'],
+  [/^Owner email not linked to an active owner on the laptop$/, 'البريد غير مربوط بمالك نشط على الكمبيوتر المحمول'],
   [/^An item with this name already exists$/, 'يوجد صنف بهذا الاسم بالفعل'],
-  [/^Stock item not found on the laptop$/, 'الصنف غير موجود على اللابتوب'],
+  [/^Stock item not found on the laptop$/, 'الصنف غير موجود على الكمبيوتر المحمول'],
   [/^Invalid .*$/, 'بيانات غير صحيحة'],
   [/^Now (.+)$/, 'الآن $1'],
   [/^Minimum set to (.+)$/, 'تم ضبط الحد الأدنى على $1'],
@@ -588,7 +588,7 @@ var STOCK_UNITS = ['pcs', 'g', 'kg', 'ml', 'L', 'bottle', 'can', 'pack', 'box', 
 var UNIT_EN = { pcs: 'Pieces (pcs)', g: 'Grams (g)', kg: 'Kilograms (kg)', ml: 'Millilitres (ml)', L: 'Litres (L)', bottle: 'Bottle', can: 'Can', pack: 'Pack', box: 'Box', bag: 'Bag', portion: 'Portion' };
 function unitLong(x) { return lang === 'ar' ? (UNIT_AR[x] || x) + ' (' + x + ')' : UNIT_EN[x] || x; }
 var STOCK_CATEGORIES = ['Coffee', 'Dairy', 'Syrups & sauces', 'Powders', 'Juices & purees', 'Tea', 'Packaging', 'Condiments', 'Retail goods', 'Food & bakery', 'Cleaning', 'Other'];
-var CAT_AR = { 'Coffee': 'قهوة', 'Dairy': 'ألبان', 'Syrups & sauces': 'سيروب وصوصات', 'Powders': 'بودرة', 'Juices & purees': 'عصائر وبيوريه', 'Tea': 'شاي', 'Packaging': 'تغليف', 'Condiments': 'إضافات', 'Retail goods': 'منتجات للبيع', 'Food & bakery': 'أكل ومخبوزات', 'Cleaning': 'تنظيف', 'Other': 'أخرى', 'General': 'عام' };
+var CAT_AR = { 'Coffee': 'قهوة', 'Dairy': 'ألبان', 'Syrups & sauces': 'سيروب وصلصات', 'Powders': 'مساحيق', 'Juices & purees': 'عصائر وبيوريه', 'Tea': 'شاي', 'Packaging': 'تغليف', 'Condiments': 'إضافات', 'Retail goods': 'منتجات للبيع', 'Food & bakery': 'أطعمة ومخبوزات', 'Cleaning': 'تنظيف', 'Other': 'أخرى', 'General': 'عام' };
 function catName(x) { return lang === 'ar' && CAT_AR[x] ? CAT_AR[x] : nm(x); }
 
 // ---------- business brand (name, logo, colours, light/dark) ----------
@@ -646,7 +646,9 @@ function money(n) { return new Intl.NumberFormat(lang === 'ar' ? 'ar-EG-u-nu-lat
 function utc(s) { if (!s) return null; return new Date(/Z$|[+-]\d\d:\d\d$/.test(s) ? s : String(s).replace(' ', 'T') + 'Z'); }
 function cairo(s, opts) { var d = utc(s); return d ? d.toLocaleString(LOCALE(), Object.assign({ timeZone: 'Africa/Cairo' }, opts || { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' })) : ''; }
 function minutesAgo(s) { var d = utc(s); return d ? Math.max(0, Math.round((Date.now() - d.getTime()) / 60000)) : null; }
-function ago(m) { return m < 1 ? t('justNow') : m < 60 ? t('minAgo', { n: m }) : m < 1440 ? t('hAgo', { n: Math.round(m / 60) }) : t('dAgo', { n: Math.round(m / 1440) }); }
+function ago(m) { return m < 1 ? t('justNow') : m < 60 ? t('minAgo', { n: m }) : m < 1440 ? t('hAgo', { n: Math.round(m / 60) }) : agoDays(Math.round(m / 1440)); }
+// Arabic counts days in four ways (يوم، يومين، 3 أيام، 11 يومًا), so each has its own text.
+function agoDays(d) { return t(d <= 1 ? 'dAgo1' : d === 2 ? 'dAgo2' : d <= 10 ? 'dAgoFew' : 'dAgo', { n: d }); }
 function uuid() { return crypto.randomUUID ? crypto.randomUUID() : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (c) { var r = crypto.getRandomValues(new Uint8Array(1))[0] % 16; return (c === 'x' ? r : (r & 3 | 8)).toString(16); }); }
 function todayCairo() { return new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo' }).format(new Date()); }
 function arrow() { return lang === 'ar' ? ' ‹' : ' ›'; }
@@ -763,30 +765,30 @@ var XL_TEXT = {
   },
   ar: {
     title: 'تصدير التقارير', download: 'إكسل', share: 'مشاركة ملف الإكسل', saveExcel: 'ملف إكسل', savePdf: 'PDF (طباعة أو حفظ)', period: 'الفترة', failed: 'تعذر إنشاء ملف الإكسل.',
-    note: 'الأخضر: إكسل، للشغل على الأرقام. الأحمر: PDF، للطباعة أو الإرسال. الاتنين فيهم المبيعات، الأصناف، الأقسام، الربح، طرق الدفع، الكاشير، المرتجعات، الدرج، المشتريات، المخزون، ساعات الموظفين، البدل والضريبة، من آخر تحديث للابتوب.',
-    needUpdate: 'حدّث نينجا على اللابتوب لتظهر تقارير الإكسل هنا.', fileWord: 'تقارير',
+    note: 'الأخضر: إكسل، للعمل على الأرقام. الأحمر: PDF، للطباعة أو الإرسال. يتضمن كلاهما المبيعات، الأصناف، الأقسام، الربح، طرق الدفع، الكاشير، عمليات الاسترجاع، الدرج، المشتريات، المخزون، ساعات الموظفين، البدل والضريبة، من آخر تحديث للكمبيوتر المحمول.',
+    needUpdate: 'حدّث نينجا على الكمبيوتر المحمول لتظهر تقارير الإكسل هنا.', fileWord: 'تقارير',
     p_today: 'اليوم', p_yesterday: 'أمس', p_week: 'آخر 7 أيام', p_month: 'هذا الشهر', p_lastMonth: 'الشهر الماضي',
     shSummary: 'ملخص', shDaily: 'المبيعات اليومية', shHours: 'ساعات الذروة', shItems: 'الأصناف', shCategories: 'الأقسام', shPayments: 'طرق الدفع',
-    shService: 'نوع الطلب', shTables: 'الطاولات', shCashiers: 'الكاشير', shRefunds: 'المرتجعات والإلغاء', shStaffItems: 'أصناف سعر الموظفين',
+    shService: 'نوع الطلب', shTables: 'الطاولات', shCashiers: 'الكاشير', shRefunds: 'الاسترجاع والإلغاء', shStaffItems: 'أصناف سعر الموظفين',
     shDrawer: 'درج النقدية', shCashMoves: 'إيداع وسحب نقدي', shSuppliers: 'المشتريات حسب المورد', shInvoices: 'فواتير المشتريات',
     shStock: 'المخزون الآن', shStockMoves: 'حركة المخزون', shHoursStaff: 'ساعات الموظفين', shAllowance: 'بدل الموظفين', shAllowanceItems: 'أصناف البدل', shVat: 'ضريبة القيمة المضافة',
-    what: 'البند', value: 'القيمة', made: 'أرقام اللابتوب من', sSales: 'المبيعات', sProfit: 'تكلفة البضاعة والربح', sOther: 'أخرى',
-    netSales: 'صافي المبيعات (بعد المرتجعات)', orders: 'الطلبات', avgTicket: 'متوسط الطلب', itemsSold: 'الأصناف المباعة', grossSales: 'قيمة المنيو (قبل الخصم)',
-    discounts: 'الخصومات', refunds: 'المرتجعات', voids: 'الإلغاءات', vat: 'ضريبة القيمة المضافة', service: 'رسوم الخدمة', salesExVat: 'المبيعات بدون الضريبة',
+    what: 'البند', value: 'القيمة', made: 'أرقام الكمبيوتر المحمول من', sSales: 'المبيعات', sProfit: 'تكلفة البضاعة والربح', sOther: 'أخرى',
+    netSales: 'صافي المبيعات (بعد الاسترجاع)', orders: 'الطلبات', avgTicket: 'متوسط الطلب', itemsSold: 'الأصناف المباعة', grossSales: 'قيمة قائمة الطعام (قبل الخصم)',
+    discounts: 'الخصومات', refunds: 'عمليات الاسترجاع', voids: 'الإلغاءات', vat: 'ضريبة القيمة المضافة', service: 'رسوم الخدمة', salesExVat: 'المبيعات بدون الضريبة',
     prevNet: 'صافي مبيعات الفترة السابقة', change: 'التغير عن الفترة السابقة', revenueExVat: 'الإيراد بدون الضريبة والخدمة', revExVatCol: 'الإيراد بدون ضريبة', cogs: 'تكلفة البضاعة',
     grossProfit: 'مجمل الربح', margin: 'هامش الربح', costedShare: 'نسبة المبيعات التي لها تكلفة وصفة', purchases: 'المشتريات',
     spendToSales: 'المشتريات كنسبة من المبيعات', staffPrice: 'خصم سعر الموظفين', allowanceCost: 'بدل الموظفين (التكلفة)', cashShort: 'عجز الدرج',
     cashOver: 'زيادة الدرج', stockValue: 'قيمة المخزون الآن', lowItems: 'أصناف عند الحد الأدنى أو أقل',
     date: 'التاريخ', hour: 'الساعة', item: 'الصنف', size: 'الحجم', category: 'القسم', quantity: 'الكمية', sales: 'المبيعات', unitCost: 'تكلفة الوحدة',
-    menuClass: 'تصنيف المنيو', method: 'طريقة الدفع', type: 'نوع الطلب', table: 'الطاولة', cashier: 'الكاشير', time: 'الوقت', reference: 'المرجع',
-    order: 'الطلب', kind: 'النوع', reason: 'السبب', amount: 'المبلغ', paidBackBy: 'رُد عن طريق', by: 'بواسطة', restocked: 'رجع للمخزون',
+    menuClass: 'تصنيف قائمة الطعام', method: 'طريقة الدفع', type: 'نوع الطلب', table: 'الطاولة', cashier: 'الكاشير', time: 'الوقت', reference: 'المرجع',
+    order: 'الطلب', kind: 'النوع', reason: 'السبب', amount: 'المبلغ', paidBackBy: 'رُد عن طريق', by: 'بواسطة', restocked: 'أُعيد للمخزون',
     opened: 'الفتح', closed: 'الإغلاق', openedBy: 'فتحه', closedBy: 'أغلقه', float: 'رصيد البداية', expected: 'المتوقع', counted: 'المعدود',
     difference: 'الفرق', notes: 'ملاحظات', supplier: 'المورد', invoices: 'الفواتير', total: 'الإجمالي', receipt: 'صورة الفاتورة', enteredOn: 'سُجلت من',
     unit: 'الوحدة', stockValueCol: 'القيمة', status: 'الحالة', low: 'منخفض', negative: 'أقل من صفر', received: 'وارد', sold: 'مستخدم في المبيعات',
     returned: 'مرتجع', waste: 'هالك', countAdj: 'تسويات الجرد', name: 'الاسم', shifts: 'الورديات', hours: 'الساعات', open: 'ما زال حاضرًا',
-    person: 'الشخص', job: 'الوظيفة', times: 'المرات', cost: 'التكلفة', menuValue: 'قيمة المنيو', charged: 'المدفوع', discount: 'الخصم', rate: 'نسبة الضريبة',
+    person: 'الشخص', job: 'الوظيفة', times: 'المرات', cost: 'التكلفة', menuValue: 'قيمة قائمة الطعام', charged: 'المدفوع', discount: 'الخصم', rate: 'نسبة الضريبة',
     totalRow: 'الإجمالي', staffPriceOrders: 'طلبات بسعر الموظفين', staffPriceDiscount: 'خصم سعر الموظفين', yes: 'نعم', no: 'لا',
-    k_refund: 'مرتجع', k_void: 'إلغاء', pay_in: 'إيداع نقدي', pay_out: 'سحب نقدي', phone: 'الموبايل', laptop: 'اللابتوب', dine_in: 'داخل المحل', takeaway: 'تيك أواي', credit: 'على الحساب',
+    k_refund: 'استرجاع', k_void: 'إلغاء', pay_in: 'إيداع نقدي', pay_out: 'سحب نقدي', phone: 'الهاتف', laptop: 'الكمبيوتر المحمول', dine_in: 'داخل المحل', takeaway: 'خارجي', credit: 'على الحساب',
     cls_Star: 'نجم', cls_Plowhorse: 'مطلوب وربحه قليل', cls_Puzzle: 'مربح وقليل البيع', cls_Dog: 'ضعيف في الاثنين', unknown: 'غير معروف',
     giftsCost: 'الضيافة (التكلفة)', shGifts: 'الضيافة', customer: 'العميل', givenBy: 'قدّمها',
     outputVat: 'ضريبة المبيعات', inputVat: 'ضريبة المشتريات', netVat: 'الضريبة المستحقة', turnoverTax: 'ضريبة رقم الأعمال (النظام المبسط)'
@@ -1079,6 +1081,17 @@ function maintenanceCard(s) {
     return h('div', { class: 'row' }, h('span', { text: d.name }, h('small', { text: d.nextDue })), h('strong', { class: d.status === 'overdue' ? 'low' : '', text: when }));
   }));
 }
+// Money owed to suppliers for goods bought on credit (when the café uses that feature): the nearest dates first.
+function supplierDuesCard(s) {
+  var d = s.supplierDues;
+  if (!d || !d.list || !d.list.length) return null;
+  return h('section', { class: 'card' }, h('h2', { text: t('supplierDues') }),
+    h('div', { class: 'row' }, h('span', { text: t('dueTotal') }), h('strong', { text: money(d.total) })),
+    d.list.map(function (x) {
+      var when = x.daysLeft === null || x.daysLeft === undefined ? t('dueNoDate') : x.daysLeft < 0 ? t('dueOverdue', { n: -x.daysLeft }) : x.daysLeft === 0 ? t('dueToday') : t('dueIn', { n: x.daysLeft });
+      return h('div', { class: 'row' }, h('span', { text: x.supplier }, h('small', { text: when + (x.nextDue ? ' · ' + x.nextDue : '') })), h('strong', { class: x.daysLeft !== null && x.daysLeft !== undefined && x.daysLeft < 0 ? 'low' : '', text: money(x.due) }));
+    }));
+}
 function today() {
   var s = state.data.snapshot, tt = s.today;
   var max = Math.max.apply(null, s.daily.map(function (d) { return d.netSales; }).concat([1]));
@@ -1086,6 +1099,7 @@ function today() {
     h('section', { class: 'card hero' }, h('span', { text: t('netSales', { day: s.businessDay }) }), h('strong', { text: money(tt.netSales) }),
       h('div', { class: 'stats' }, h('div', null, h('b', { text: String(tt.orders) }), h('small', { text: t('orders') })), h('div', null, h('b', { text: money(tt.averageTicket) }), h('small', { text: t('average') })), h('div', null, h('b', { text: money(tt.discounts) }), h('small', { text: t('discounts') })))),
     maintenanceCard(s),
+    supplierDuesCard(s),
     h('p', { class: 'note', text: t('dayNote') }),
     profitCard(tt.profit),
     h('section', { class: 'card' }, h('h2', { text: t('last14') }),
@@ -1440,7 +1454,7 @@ function pushState() {
   return navigator.serviceWorker.ready.then(function (reg) { return reg.pushManager.getSubscription(); })
     .then(function (sub) { return sub ? 'on' : 'off'; }).catch(function () { return 'off'; });
 }
-var PUSH_KINDS = ['clock', 'day', 'stock', 'shifts', 'maintenance'];
+var PUSH_KINDS = ['clock', 'day', 'stock', 'shifts', 'maintenance', 'dues'];
 function myKinds() {
   var raw = kv('ninja.notifyKinds');
   if (!raw) return PUSH_KINDS.slice();
@@ -1593,7 +1607,7 @@ document.addEventListener('visibilitychange', function () {
 
 // ---------- profile ----------
 var PROFILE_TITLES = { notifications: 'notifications', appearance: 'appearance', security: 'security', password: 'changePassword' };
-var KIND_ICON = { clock: 'clock', day: 'day', stock: 'box', shifts: 'shifts', maintenance: 'box' };
+var KIND_ICON = { clock: 'clock', day: 'day', stock: 'box', shifts: 'shifts', maintenance: 'box', dues: 'day' };
 function profile() {
   if (state.profileView === 'notifications') return profileNotifications();
   if (state.profileView === 'appearance') return profileAppearance();
